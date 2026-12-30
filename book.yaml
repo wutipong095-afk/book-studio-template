@@ -1,0 +1,43 @@
+# Book Studio Configuration
+# แก้ไขข้อมูลหนังสือ ลำดับบท และการตั้งค่าการผลิตเอกสารได้ที่นี่
+
+book:
+  title: "Modern Book Writing Studio"
+  subtitle: "คู่มือและต้นแบบการเขียนหนังสือสมัยใหม่ด้วย Wiki, Mini RAG และ Git"
+  author: "Your Name"
+  language: "th"
+  version: "0.1.0"
+  publisher: "Independent Publishing"
+  cover_image: "assets/images/cover/cover-placeholder.svg"
+
+paths:
+  manuscript_dir: "manuscript"
+  wiki_dir: "wiki"
+  images_dir: "assets/images"
+  fonts_dir: "assets/fonts/sarabun"
+  output_dir: "dist"
+  index_db: ".studio_cache/rag_index.sqlite"
+
+# กำหนดลำดับบทที่จะรวมเป็นหนังสือตอน Export PDF / DOCX
+chapters:
+  - "manuscript/00-preface.md"
+  - "manuscript/01-chapter-one.md"
+  - "manuscript/02-chapter-two.md"
+
+# รวมหน้า Wiki ภาคผนวกเข้าไปท้ายเล่มด้วยหรือไม่
+append_wiki_glossary: true
+
+export:
+  filename_prefix: "modern-book"
+  page_size: "A5"           # A4, A5, B5, Letter
+  font_family: "'Sarabun', 'TH Sarabun New', 'Noto Sans Thai', sans-serif"
+  docx_font: "TH Sarabun New"
+  normalize_thai: true      # แก้ไขลำดับวรรณยุกต์ทับสระ (่ ้ ๊ ๋ + ิ ี ึ ื ั ำ) อัตโนมัติด้วย Python
+  include_cover: true
+  include_toc: true
+
+rag:
+  chunk_size: 450
+  chunk_overlap: 80
+  top_k: 5
+  gemini_model: "gemini-2.5-flash"

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "book-studio"
+version = "0.1.0"
+description = "Modern book writing template with Wiki (.md + .wiki/.mediawiki), Local-first Mini RAG, separated image assets, and PDF/DOCX publishing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "PyYAML>=6.0.1",
+    "markdown>=3.7",
+    "python-docx>=1.1.2",
+    "Pillow>=10.4.0",
+    "python-dotenv>=1.0.1",
+    "pythainlp>=5.0.0",
+]
+
+[project.optional-dependencies]
+ai = [
+    "google-genai>=1.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+book-studio = "studio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["studio*"]

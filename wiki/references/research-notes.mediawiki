@@ -1,0 +1,11 @@
+== บันทึกการวิจัย (Research Notes) ==
+เอกสารนี้จัดเก็บในนามสกุล <code>.mediawiki</code> เพื่อยืนยันการรองรับทั้ง <code>.wiki</code> และ <code>.mediawiki</code>
+
+=== แหล่งอ้างอิงหลัก ===
+# การจัดโครงสร้างเอกสารแบบแยกส่วน (Modular Documentation)
+# การค้นหาข้อมูลภาษาไทยด้วย Character N-gram ร่วมกับคำสำคัญ
+# การจัดหน้าหนังสืออัตโนมัติผ่าน CSS Paged Media และ python-docx
+
+=== การเชื่อมโยง ===
+* ดูรายละเอียดกระบวนการทำงานที่ [[Modern Book Workflow]]
+* ดูตัวอย่างประวัติบุคคลที่ [[Sample Persona]]
